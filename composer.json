@@ -1,0 +1,20 @@
+{
+    "name": "nebraska-dev/cronk",
+    "description": "A hello world package to test PHP releases.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Nebraska Dev",
+            "email": "oss-exit-gate-team@google.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "NebraskaDev\\Cronk\\": "src/"
+        }
+    }
+}
